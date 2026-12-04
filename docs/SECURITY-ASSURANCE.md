@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 This document states what users of `netresearch/nr-saml-auth` can and cannot expect in terms of security, where the extension's trust boundaries are, and which code counters the weaknesses that matter for it. It describes the code on `main` and the SAML processing of the frontend login in `AuthenticationService::getUser()` and `SamlService`, the backend module and the settings records; when this file and the code disagree, the code wins and this file is corrected. Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md), not in public issues. The component map is in [ARCHITECTURE.md](ARCHITECTURE.md).
@@ -85,7 +85,7 @@ Users cannot expect:
 
 ## Verification
 
-The unit and functional tests run in CI on every pull request (`.github/workflows/ci.yml`); PHPStan runs at level 10, and Opengrep runs under the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast). The full list of pull-request checks is in [CONTRIBUTING.md](../CONTRIBUTING.md#governance-and-policies). Locally:
+The unit and functional tests run in CI on every pull request (`.github/workflows/ci.yml`); PHPStan runs at level 10, and Opengrep runs under the [organisation rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast). The full list of pull-request checks is in [CONTRIBUTING.md](../CONTRIBUTING.md#governance-and-policies). Locally:
 
 ```bash
 composer ci:test:php:unit

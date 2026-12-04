@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -17,7 +17,7 @@
 
 If you discover a security vulnerability in this extension, please report it responsibly:
 
-1. **Email**: Send details to [GitHub Security Advisories](https://github.com/netresearch/t3x-nr-saml-auth/security/advisories/new)
+1. **Email**: Send details to [GitHub Security Advisories](https://github.com/lufox-digital/t3x-nr-saml-auth/security/advisories/new)
 2. **Subject**: `[SECURITY] TYPO3 nr_saml_auth - Brief description`
 3. **Include**:
    - Type of vulnerability

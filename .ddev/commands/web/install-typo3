@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 ## Description: Installs a specific TYPO3 version (13 or 14) in .build/ directory and links the extension
 ## Usage: install-typo3 [13|14|all]

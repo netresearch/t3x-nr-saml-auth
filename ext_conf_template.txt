@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # cat=basic/enable; type=boolean; label=Enable debug mode: Log detailed SAML communication for troubleshooting
 debugMode = 0

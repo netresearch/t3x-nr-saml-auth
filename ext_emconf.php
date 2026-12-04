@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 $EM_CONF[$_EXTKEY] = [
@@ -10,8 +10,8 @@ $EM_CONF[$_EXTKEY] = [
     'description' => 'Single sign-on (SSO) for frontend users via SAML.',
     'category' => 'services',
     'author' => 'Torsten Fink, Tobias Hein, Christopher Rath',
-    'author_email' => 'torsten.fink@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_email' => 'torsten.fink@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'stable',
     'version' => '13.1.0',
     'constraints' => [
