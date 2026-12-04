@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Architecture
 
 Agent-facing component map for `nr_saml_auth`. For prose documentation see `Documentation/` (rendered for docs.typo3.org); for contribution rules see `AGENTS.md` and `CONTRIBUTING.md`.
@@ -41,6 +41,6 @@ No enforced architecture test exists (no `Tests/Architecture/`). Observable conv
 
 ## Key decisions
 
-- CI matrix and shared jobs come from the reusable `netresearch/typo3-ci-workflows` (`.github/workflows/ci.yml` for the test matrix, `checks.yml` for security/quality gates) — matrix intent is commented inline in `ci.yml`.
+- CI matrix and shared jobs come from the reusable `lufox-digital/typo3-ci-workflows` (`.github/workflows/ci.yml` for the test matrix, `checks.yml` for security/quality gates) — matrix intent is commented inline in `ci.yml`.
 - Rector/CGL configs delegate to the shared org config (`Build/rector.php`, `.php-cs-fixer.php`); PHPStan runs at level 10 with the shared org config (`phpstan.neon`).
 - No ADR directory exists; record future architecture decisions in PRs or introduce `docs/adr/` when needed.

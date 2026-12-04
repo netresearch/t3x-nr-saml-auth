@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 ..  include:: /Includes.rst.txt
 
@@ -22,7 +22,7 @@ and then access multiple applications without re-entering credentials.
 Extension Features
 ==================
 
-The Netresearch SAML Auth extension provides:
+The Lufox SAML Auth extension provides:
 
 *  **Frontend Authentication**: SAML-based login for frontend users
 *  **Auto-Discovery**: Automatic SAML configuration detection based on domain
@@ -56,4 +56,4 @@ Support
 =======
 
 For issues and feature requests, please use the
-`GitHub issue tracker <https://github.com/netresearch/t3x-nr-saml-auth/issues>`__.
+`GitHub issue tracker <https://github.com/lufox-digital/t3x-nr-saml-auth/issues>`__.

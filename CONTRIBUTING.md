@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing to TYPO3 SAML Auth
 
 Thank you for your interest in contributing to this TYPO3 extension!
@@ -12,7 +12,7 @@ This project follows the [TYPO3 Code of Conduct](https://typo3.org/community/cod
 
 ### Reporting Bugs
 
-1. Check [existing issues](https://github.com/netresearch/t3x-nr-saml-auth/issues) to avoid duplicates
+1. Check [existing issues](https://github.com/lufox-digital/t3x-nr-saml-auth/issues) to avoid duplicates
 2. Use the [bug report template](.github/ISSUE_TEMPLATE/bug_report.yml)
 3. Include:
    - TYPO3 and PHP versions
@@ -32,7 +32,7 @@ This project follows the [TYPO3 Code of Conduct](https://typo3.org/community/cod
 
 ```bash
 # Clone the repository
-git clone https://github.com/netresearch/t3x-nr-saml-auth.git
+git clone https://github.com/lufox-digital/t3x-nr-saml-auth.git
 cd t3x-nr-saml-auth
 
 # Install dependencies
@@ -127,25 +127,25 @@ make docs-serve  # Serve at http://localhost:8000
 
 ## Questions?
 
-- Open a [GitHub Discussion](https://github.com/netresearch/t3x-nr-saml-auth/discussions)
+- Open a [GitHub Discussion](https://github.com/lufox-digital/t3x-nr-saml-auth/discussions)
 - Join [TYPO3 Slack](https://typo3.slack.com) #typo3-extensions
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, how committed secrets are detected, and when secrets are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, how committed secrets are detected, and when secrets are rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
 
 Checks that run on every pull request in this repository:
 
-- `.github/workflows/checks.yml`: Composer Audit (fails on any advisory for an installed package) and Opengrep SAST (fails a pull request as the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast) sets out), both through `typo3-ci-workflows`' `security.yml`; Dependency Review (fails on newly added dependencies with a vulnerability of severity high or higher); PHP License Audit (`license-check.yml`, fails when `composer licenses` reports a dependency licence of `SSPL`, `BSL` or `BUSL`, or an `SSPL-` or `BUSL-` identifier of any version; `BSL-1.0` passes); CodeQL for the workflow files (the repository contains no JavaScript, and CodeQL has no PHP analysis; PHPStan and Opengrep cover the PHP code); Betterleaks secret scanning; zizmor for the workflow files; the pull request quality check (`pr-quality`); the aggregate gate `All security checks`, which fails when any of these jobs fails. The fuzz job looks for `Build/phpunit.xml`, which does not exist here, and is skipped.
+- `.github/workflows/checks.yml`: Composer Audit (fails on any advisory for an installed package) and Opengrep SAST (fails a pull request as the [organisation rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast) sets out), both through `typo3-ci-workflows`' `security.yml`; Dependency Review (fails on newly added dependencies with a vulnerability of severity high or higher); PHP License Audit (`license-check.yml`, fails when `composer licenses` reports a dependency licence of `SSPL`, `BSL` or `BUSL`, or an `SSPL-` or `BUSL-` identifier of any version; `BSL-1.0` passes); CodeQL for the workflow files (the repository contains no JavaScript, and CodeQL has no PHP analysis; PHPStan and Opengrep cover the PHP code); Betterleaks secret scanning; zizmor for the workflow files; the pull request quality check (`pr-quality`); the aggregate gate `All security checks`, which fails when any of these jobs fails. The fuzz job looks for `Build/phpunit.xml`, which does not exist here, and is skipped.
 - `.github/workflows/ci.yml`: PHP lint, code style (PHP-CS-Fixer, `.php-cs-fixer.php`), PHPStan (level 10, `phpstan.neon`, and, advisory by default, once more against the newest PHPUnit as `PHPStan (unpinned PHPUnit)`), Rector (`Build/rector.php`), unit tests and functional tests (SQLite) on PHP 8.2 to 8.6 with TYPO3 13.4 and 14.3, and the rendering of `Documentation/`, summarised by the aggregate gate `ci / All CI checks`.
 - `.github/workflows/harness-verify.yml`: `Build/Scripts/verify-harness.sh`.
-- `.github/workflows/check-template-drift.yml`: drift of the workflow files from the `netresearch/.github` typo3-extension template.
+- `.github/workflows/check-template-drift.yml`: drift of the workflow files from the `lufox-digital/.github` typo3-extension template.
 
 The security expectations, trust boundaries and the code behind them are in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 

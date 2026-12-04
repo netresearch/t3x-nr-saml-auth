@@ -1,8 +1,8 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # SAML Frontend Authentication for TYPO3
 
-[![CI](https://github.com/netresearch/t3x-nr-saml-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/t3x-nr-saml-auth/actions/workflows/ci.yml)
+[![CI](https://github.com/lufox-digital/t3x-nr-saml-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/t3x-nr-saml-auth/actions/workflows/ci.yml)
 [![TYPO3](https://img.shields.io/badge/TYPO3-13.4%20|%2014.3-orange.svg)](https://typo3.org/)
 [![PHP](https://img.shields.io/badge/PHP-8.2%20--%208.6-blue.svg)](https://www.php.net/)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%2010-brightgreen.svg)](https://phpstan.org/)
@@ -130,4 +130,4 @@ GPL-2.0-or-later. See [LICENSE](LICENSE) for details.
 
 ## Support
 
-For issues and feature requests, please use the [GitHub issue tracker](https://github.com/netresearch/t3x-nr-saml-auth/issues).
+For issues and feature requests, please use the [GitHub issue tracker](https://github.com/lufox-digital/t3x-nr-saml-auth/issues).
