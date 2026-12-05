@@ -111,7 +111,6 @@ return [
         // Agent instructions. The basename match also catches the scoped copies
         // in Classes/, Documentation/ and Tests/.
         'AGENTS.md',
-        'CLAUDE.md',
         // Repository tooling with no runtime meaning in an installed extension.
         'bestpractices.json',
         'gitleaks.toml',
